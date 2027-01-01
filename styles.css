@@ -16,12 +16,12 @@
   --orange-edge: #ff8f5c;
   --orange-tint: #fff0e6;
   --orange-ink: #b83b07;
-  --yellow: #e04d0e;
-  --yellow-edge: #ff9a6b;
-  --sky: #ffdcc6;
-  --peach: #f6e7d8;
-  --pink: #f7e6dc;
-  --lavender: #ede4dc;
+  --yellow: #eef92c;
+  --yellow-edge: #fafdbf;
+  --sky: #70d2f3;
+  --peach: #fef0e0;
+  --pink: #f0c4ec;
+  --lavender: #d9daea;
 
   --container: 1040px;
   --gutter: 16px;
@@ -110,16 +110,16 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 /* Primary */
 .btn--primary {
-  background-color: var(--orange-deep);
-  color: #ffffff;
+  background-color: var(--yellow);
+  color: var(--ink);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.28),
-    inset 0 -1px 0 rgba(120, 32, 0, 0.24),
-    0 0 0 1px rgba(184, 59, 7, 0.25),
-    0 4px 14px -4px rgba(224, 77, 14, 0.35);
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    inset 0 -1px 0 rgba(80, 88, 0, 0.16),
+    0 0 0 1px rgba(2, 2, 2, 0.12),
+    0 1px 2px rgba(2, 2, 2, 0.08);
 }
 .btn--primary:hover {
-  background-color: var(--orange-hover);
+  background-color: #e2ef1e;
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.28),
     inset 0 -1px 0 rgba(120, 32, 0, 0.28),
@@ -240,16 +240,16 @@ body:has(.ib) .hero { padding-top: 177px; }
   gap: 9px;
   flex-shrink: 0;
   font-family: var(--satoshi, "Inter", system-ui, sans-serif);
-  font-size: 20px;
-  font-weight: 700;
-  line-height: 1;
-  letter-spacing: -0.03em;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.137px;
   color: var(--ink);
   white-space: nowrap;
 }
 .nav__logo .brand__mark {
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   flex: none;
   transition: transform 0.45s var(--ease-spring);
 }
@@ -619,10 +619,10 @@ body:has(.ib) .hero { padding-top: 177px; }
   --yellow-soft: #fff0e6;
   --step-ink: #191b20;
   --line: rgba(0, 0, 0, 0.08);
-  --mint: #f6e7d8;
-  --mist: #efe4d9;
-  --foot-ink: #161413;
-  --foot-muted: #5c5652;
+  --mint: #ddefbb;
+  --mist: #d7e3eb;
+  --foot-ink: #0a221f;
+  --foot-muted: #546462;
   --satoshi: "Satoshi", "Inter", system-ui, sans-serif;
 }
 .glass-pill {
@@ -1029,8 +1029,8 @@ a.cinfo__card:hover .cinfo__value { background-size: 100% 1px; }
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font: 700 22px/1 var(--satoshi);
-  letter-spacing: -0.03em;
+  font: 500 24px/1 var(--satoshi);
+  letter-spacing: -0.4px;
   color: var(--foot-ink);
   background: none !important;
   white-space: nowrap;
@@ -1055,19 +1055,19 @@ a.cinfo__card:hover .cinfo__value { background-size: 100% 1px; }
   justify-content: flex-start;
   align-items: center;
   gap: 0.22em;
-  font: 700 clamp(26px, 8.2vw, 112px)/1 var(--satoshi);
+  font: 700 clamp(34px, 10.5vw, 148px)/1 var(--satoshi);
   letter-spacing: -0.04em;
   color: #e9edee;
   user-select: none;
   white-space: nowrap;
 }
 .footer__mark span {
-  background: linear-gradient(90deg, #9aa3a8 0%, #1b1b1b 42%, #ff641e 68%, #ffd9c4 100%);
+  background: linear-gradient(90deg, #111111 0%, #3a444c 34%, #9db3c0 68%, #dbe7ee 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
-.footer__o { align-self: center; width: auto; height: 0.96em; margin: 0; will-change: transform; filter: grayscale(1); opacity: 0.35; }
+.footer__o { align-self: center; width: auto; height: 0.96em; margin: 0; will-change: transform; }
 .footer__col a, .footer__privacy {
   background: linear-gradient(currentColor, currentColor) 100% 100% / 0 1px no-repeat;
   transition: color 0.3s, background-size 0.5s var(--ease-out);
@@ -1224,7 +1224,7 @@ a.cinfo__card:hover .cinfo__value { background-size: 100% 1px; }
     position: fixed;
     inset: 0;
     z-index: 40;
-    background: linear-gradient(180deg, #ffe3d1 0%, var(--bg) 45%, var(--peach) 100%);
+    background: linear-gradient(180deg, #e9f7fd 0%, var(--bg) 45%, var(--peach) 100%);
     clip-path: circle(0% at calc(100% - 46px) 54px);
     visibility: hidden;
     transition: clip-path 0.8s var(--ease-out), visibility 0s 0.8s;
