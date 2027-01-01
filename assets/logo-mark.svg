@@ -1,12 +1,12 @@
 <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="tile-top" x1="24" y1="4" x2="24" y2="24" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FF7F42"/>
-      <stop offset="100%" stop-color="#FF641E"/>
+      <stop offset="0%" stop-color="#E8EC3F"/>
+      <stop offset="100%" stop-color="#C9D61A"/>
     </linearGradient>
     <linearGradient id="facet-left" x1="7" y1="17" x2="23" y2="43" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1E1E1E"/>
-      <stop offset="100%" stop-color="#0B0B0B"/>
+      <stop offset="0%" stop-color="#FF7F42"/>
+      <stop offset="100%" stop-color="#FF641E"/>
     </linearGradient>
     <linearGradient id="facet-right" x1="41" y1="17" x2="25" y2="43" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#333333"/>
@@ -15,7 +15,7 @@
   </defs>
   <!-- Top diamond facet: precision ceramic tile (Tile) -->
   <path d="M24 4.5L41.5 14.3L24 24.1L6.5 14.3L24 4.5Z" fill="url(#tile-top)"/>
-  <path d="M24 7.4L36.4 14.3L24 21.2L11.6 14.3L24 7.4Z" stroke="#FFA57A" stroke-opacity="0.55" stroke-width="1"/>
+  <path d="M24 7.4L36.4 14.3L24 21.2L11.6 14.3L24 7.4Z" stroke="#8A9410" stroke-opacity="0.65" stroke-width="1"/>
 
   <!-- Left architectural facet with clean water droplet (Tap) -->
   <path d="M6.5 17.4L22.4 26.3V43.5L6.5 34.6V17.4Z" fill="url(#facet-left)"/>

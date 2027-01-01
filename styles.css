@@ -240,7 +240,7 @@ body:has(.ib) .hero { padding-top: 177px; }
   gap: 9px;
   flex-shrink: 0;
   font-family: var(--satoshi, "Inter", system-ui, sans-serif);
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 700;
   line-height: 1;
   letter-spacing: -0.03em;
@@ -248,8 +248,8 @@ body:has(.ib) .hero { padding-top: 177px; }
   white-space: nowrap;
 }
 .nav__logo .brand__mark {
-  width: 34px;
-  height: 34px;
+  width: 40px;
+  height: 40px;
   flex: none;
   transition: transform 0.45s var(--ease-spring);
 }
@@ -1052,7 +1052,7 @@ a.cinfo__card:hover .cinfo__value { background-size: 100% 1px; }
 .footer__mark {
   margin-top: 72px;
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: center;
   gap: 0.22em;
   font: 700 clamp(26px, 8.2vw, 112px)/1 var(--satoshi);
@@ -1061,7 +1061,13 @@ a.cinfo__card:hover .cinfo__value { background-size: 100% 1px; }
   user-select: none;
   white-space: nowrap;
 }
-.footer__o { align-self: center; width: auto; height: 0.96em; margin: 0; will-change: transform; }
+.footer__mark span {
+  background: linear-gradient(90deg, #9aa3a8 0%, #1b1b1b 42%, #ff641e 68%, #ffd9c4 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.footer__o { align-self: center; width: auto; height: 0.96em; margin: 0; will-change: transform; filter: grayscale(1); opacity: 0.35; }
 .footer__col a, .footer__privacy {
   background: linear-gradient(currentColor, currentColor) 100% 100% / 0 1px no-repeat;
   transition: color 0.3s, background-size 0.5s var(--ease-out);
