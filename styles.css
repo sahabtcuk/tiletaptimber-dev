@@ -179,9 +179,9 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 .h2 {
   font-size: 48px;
-  font-weight: 500;
+  font-weight: 600;
   line-height: 1.2;
-  letter-spacing: -0.5px;
+  letter-spacing: -1.2px;
 }
 
 /* split-text line masks (built by JS) */
@@ -240,10 +240,10 @@ body:has(.ib) .hero { padding-top: 177px; }
   gap: 9px;
   flex-shrink: 0;
   font-family: var(--satoshi, "Inter", system-ui, sans-serif);
-  font-size: 24px;
-  font-weight: 500;
-  line-height: 1.2;
-  letter-spacing: 0.137px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
   color: var(--ink);
   white-space: nowrap;
 }
@@ -347,9 +347,9 @@ body:has(.ib) .hero { padding-top: 177px; }
 .hero__title {
   max-width: 606px;
   font-size: 60px;
-  font-weight: 500;
+  font-weight: 600;
   line-height: 1.2;
-  letter-spacing: -1.5px;
+  letter-spacing: -2.2px;
 }
 .hero__sub { max-width: 564px; margin-top: -16px; font-size: 18px; line-height: 1.6; color: var(--ink-72); }
 .hero__actions { display: flex; gap: 12px; }
@@ -1029,8 +1029,8 @@ a.cinfo__card:hover .cinfo__value { background-size: 100% 1px; }
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font: 500 24px/1 var(--satoshi);
-  letter-spacing: -0.4px;
+  font: 700 22px/1 var(--satoshi);
+  letter-spacing: -0.03em;
   color: var(--foot-ink);
   background: none !important;
   white-space: nowrap;
@@ -1044,7 +1044,7 @@ a.cinfo__card:hover .cinfo__value { background-size: 100% 1px; }
 .footer__logo:hover .brand__mark { transform: scale(1.06) rotate(-3deg); }
 .footer__about { margin-top: 16px; max-width: 280px; font-size: 15px; line-height: 1.7; }
 .footer__col { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; font-size: 15px; line-height: 1.6; }
-.footer__h { margin-bottom: 10px; font-size: 16px; font-weight: 500; color: var(--foot-ink); }
+.footer__h { margin-bottom: 10px; font-size: 16px; font-weight: 700; color: var(--foot-ink); }
 .footer__contact { margin-top: 12px; display: flex; flex-direction: column; gap: 12px; }
 .footer__contact a { display: flex; align-items: flex-start; gap: 10px; }
 .footer__contact svg { flex: none; width: 18px; height: 18px; margin-top: 3px; fill: none; stroke: var(--foot-ink); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
